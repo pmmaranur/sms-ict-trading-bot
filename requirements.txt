@@ -1,0 +1,5 @@
+MetaTrader5>=5.0.37
+PyYAML>=6.0
+requests>=2.0
+# Optional SMS provider libraries
+# twilio>=8.0
